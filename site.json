@@ -1,0 +1,18 @@
+{
+  "name": "Pretendshire Bike Shops",
+  "tagline": "Who fixes, sells and hires out bikes in a county that does not exist",
+  "url": "https://bikes.example",
+  "accent": "#1f5c4a",
+  "noun": ["shop", "shops"],
+  "type": "BikeStore",
+  "email": "hello@bikes.example",
+  "footer": "A sample. Every shop, person and address here is made up.",
+  "payLink": "https://example.com/your-stripe-payment-link",
+  "spot": "$120 a year",
+  "categories": {
+    "Repair": "Shops that take in a broken bike and give it back working.",
+    "E-bikes": "Where to test ride an electric bike, or get a motor looked at.",
+    "Kids' bikes": "First bikes, trade-ins when they are outgrown, and patient staff.",
+    "Hire": "Bikes by the hour or the week, for visitors and for trying before buying."
+  }
+}

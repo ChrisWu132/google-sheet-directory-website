@@ -1,0 +1,11 @@
+Directory Site. (c) 2026 Anvol, Inc.
+
+Free files (render.mjs, build.mjs, listings.csv, site.json, DIRECTORY.md): use them for any site, yours
+or a client's, commercial or not, with any number of listings. Please leave the "Built with Directory
+Site" line in place. It is what pays for the free files. Nothing technical stops you from deleting it;
+we ask you not to.
+
+Paid file (pro.mjs): one payment covers every directory you or your clients run, without that line.
+Edit it as you like. Do not sell or publish it as a directory generator, template or library of your own.
+
+The sites you build are yours. No warranty. The shops, people and addresses in the sample are made up.
